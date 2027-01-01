@@ -1,0 +1,491 @@
+{
+  "version": "1.0",
+  "year": 2026,
+  "assetRoot": "./",
+  "description": "2026年のTimelineイベントとユーザー提供画像を結びつけるための表示用マニフェスト。media配列にはassetsのidを指定する。",
+  "assets": [
+    {
+      "id": "img-struggle-of-seeds-title",
+      "src": "struggle-of-seeds-title.png",
+      "alt": "Struggle of Seedsのタイトルスライドと、展示空間に設置されたロボットカメラ",
+      "kind": "image",
+      "source": "user-attachment",
+      "reviewNeeded": false
+    },
+    {
+      "id": "img-struggle-of-seeds-icrs-art-london",
+      "src": "struggle-of-seeds-icrs-art-london.jpg",
+      "alt": "ICSR + ART London 2026の会場で展示されたStruggle of Seedsのロボット作品",
+      "kind": "image",
+      "source": "user-attachment",
+      "role": "installation",
+      "reviewNeeded": false
+    },
+    {
+      "id": "img-struggle-of-seeds-robot-2",
+      "src": "struggle-of-seeds-robot-2.jpg",
+      "alt": "暗い展示空間でカメラとモニターを備えた白いロボットアーム",
+      "kind": "image",
+      "source": "user-attachment",
+      "role": "detail",
+      "reviewNeeded": false
+    },
+    {
+      "id": "img-struggle-of-seeds-robot-3",
+      "src": "struggle-of-seeds-robot-3.jpg",
+      "alt": "モニターとカメラを搭載した白いロボットアームのクローズアップ",
+      "kind": "image",
+      "source": "user-attachment",
+      "role": "detail",
+      "reviewNeeded": false
+    },
+    {
+      "id": "img-struggle-of-seeds-installation-3",
+      "src": "struggle-of-seeds-installation-3.jpg",
+      "alt": "展示空間の中央に設置されたロボットと、背景スクリーンに映る人の影",
+      "kind": "image",
+      "source": "user-attachment",
+      "role": "installation",
+      "reviewNeeded": false
+    },
+    {
+      "id": "img-struggle-of-seeds-installation-2",
+      "src": "struggle-of-seeds-installation-2.jpg",
+      "alt": "青い照明の中でダンサーとロボットが向き合うパフォーマンス展示",
+      "kind": "image",
+      "source": "user-attachment",
+      "role": "performance",
+      "reviewNeeded": false
+    },
+    {
+      "id": "img-struggle-of-seeds-performance-wide",
+      "src": "struggle-of-seeds-performance-wide.jpg",
+      "alt": "白いスクリーンと影、吊り下げられたカメラ、中央で動くパフォーマーによる舞台作品",
+      "kind": "image",
+      "source": "user-attachment",
+      "role": "performance",
+      "reviewNeeded": false
+    },
+    {
+      "id": "img-struggle-of-seeds-robot-performance",
+      "src": "struggle-of-seeds-robot-performance.jpg",
+      "alt": "暗い舞台でロボットと二人のダンサーが動きを交わすパフォーマンス",
+      "kind": "image",
+      "source": "user-attachment",
+      "role": "performance",
+      "reviewNeeded": false
+    },
+    {
+      "id": "img-struggle-of-seeds-robot-and-audience",
+      "src": "struggle-of-seeds-robot-and-audience.jpg",
+      "alt": "プロジェクションの前でロボットを見つめる二人の参加者",
+      "kind": "image",
+      "source": "user-attachment",
+      "role": "interaction",
+      "reviewNeeded": false
+    },
+    {
+      "id": "img-struggle-of-seeds-team",
+      "src": "struggle-of-seeds-team.jpg",
+      "alt": "展示会場でロボットを囲む制作チームと参加者",
+      "kind": "image",
+      "source": "user-attachment",
+      "role": "team",
+      "reviewNeeded": false
+    },
+    {
+      "id": "img-research-overview-art-robot-ai",
+      "src": "research-overview-art-robot-ai.png",
+      "alt": "Art、Robot、AIの3つの問いと研究発表のロゴをまとめたスライド",
+      "kind": "image",
+      "source": "user-attachment",
+      "reviewNeeded": false
+    },
+    {
+      "id": "img-accenture-art-salon-detail",
+      "src": "accenture-art-salon-detail.png",
+      "alt": "Accenture Art Salonの展示パネルを近距離から撮影した写真",
+      "kind": "image",
+      "source": "user-attachment",
+      "reviewNeeded": true,
+      "reviewNote": "T3 Photo Festivalとの直接の対応は推定。実際の展示名を確認して確定する。"
+    },
+    {
+      "id": "img-exhibition-visitor-view",
+      "src": "exhibition-visitor-view.png",
+      "alt": "展示作品と解説パネルを見ながら会場を歩く来場者",
+      "kind": "image",
+      "source": "user-attachment",
+      "reviewNeeded": true,
+      "reviewNote": "展示会場は推定。T3 Photo Festivalまたは別展示のどちらかを確認する。"
+    },
+    {
+      "id": "img-event-schedule-detail",
+      "src": "event-schedule-detail.png",
+      "alt": "ピンク色の行で強調されたイベントスケジュールのクローズアップ",
+      "kind": "image",
+      "source": "user-attachment",
+      "reviewNeeded": true,
+      "reviewNote": "SEC IDEA FESまたは関連イベントのスケジュール素材として暫定登録。"
+    },
+    {
+      "id": "img-sec-idea-fes-hall-a",
+      "src": "sec-idea-fes-hall-a.jpg",
+      "alt": "SEC IDEA FES 2026の会場で、大型スクリーンと研究ポスターを囲む参加者",
+      "kind": "image",
+      "source": "user-attachment",
+      "role": "event",
+      "reviewNeeded": false
+    },
+    {
+      "id": "img-t3-photo-festival-title",
+      "src": "t3-photo-festival-title.png",
+      "alt": "T3 Photo Festival Tokyo 2026の会場外観と開催期間",
+      "kind": "image",
+      "source": "user-attachment",
+      "reviewNeeded": false
+    },
+    {
+      "id": "img-pollinator-badge",
+      "src": "pollinator-badge.png",
+      "alt": "Pollinator Networkと印刷された青と紫のネームカード",
+      "kind": "image",
+      "source": "user-attachment",
+      "reviewNeeded": false
+    },
+    {
+      "id": "img-conference-hall",
+      "src": "conference-hall.png",
+      "alt": "大きな会場でポスター発表と参加者が並ぶカンファレンス風景",
+      "kind": "image",
+      "source": "user-attachment",
+      "reviewNeeded": true,
+      "reviewNote": "CVPR Art Gallery関連素材として暫定登録。会場名を確認する。"
+    },
+    {
+      "id": "img-lecture-audience",
+      "src": "lecture-audience.png",
+      "alt": "講義会場でスクリーンの作品説明を行う登壇者と聴講者",
+      "kind": "image",
+      "source": "user-attachment",
+      "reviewNeeded": true,
+      "reviewNote": "5月の京都精華大学特別講義か、8月の東京国際工科専門職大学特別講義かを確認する。"
+    },
+    {
+      "id": "img-cvpr-art-without-tattoo-page",
+      "src": "cvpr-art-without-tattoo-page.png",
+      "alt": "CVPR ArtのWithout Tattoo作品ページと、生成されたポートレート作品のグリッド",
+      "kind": "image",
+      "source": "user-attachment",
+      "reviewNeeded": false
+    },
+    {
+      "id": "img-cvpr-art-gallery-grid",
+      "src": "cvpr-art-gallery-grid.png",
+      "alt": "CVPR 2026 Art Galleryの作品一覧ページ",
+      "kind": "image",
+      "source": "user-attachment",
+      "reviewNeeded": false
+    },
+    {
+      "id": "img-london-arts-contact-sheet",
+      "src": "london-arts-contact-sheet.png",
+      "alt": "ロンドンの美術館やデジタルアート展示を記録した多数のサムネイルによるコンタクトシート",
+      "kind": "image",
+      "source": "user-attachment",
+      "reviewNeeded": true,
+      "reviewNote": "UAL Stratfordでのインタビュー周辺素材として暫定登録。"
+    },
+    {
+      "id": "img-creative-ai-meetup-room",
+      "src": "creative-ai-meetup-room.png",
+      "alt": "観客の前でスクリーンに作品を映しながらCreative AI Meetupで話す会場風景",
+      "kind": "image",
+      "source": "user-attachment",
+      "reviewNeeded": false
+    },
+    {
+      "id": "img-creative-ai-meetup-idealondon",
+      "src": "creative-ai-meetup-idealondon.png",
+      "alt": "IDEA Londonで行われたCreative AI Meetupの登壇スライドとスピーカー",
+      "kind": "image",
+      "source": "user-attachment",
+      "reviewNeeded": false
+    }
+  ],
+  "timeline": [
+    {
+      "id": "2026-01",
+      "month": "01",
+      "label": "January",
+      "events": [
+        {
+          "id": "2026-01-creative-ai-meetup-idealondon",
+          "title": "Creative AI Meetup 登壇",
+          "location": "IDEA London",
+          "category": "community",
+          "featured": true,
+          "media": ["img-creative-ai-meetup-idealondon"]
+        }
+      ]
+    },
+    {
+      "id": "2026-02",
+      "month": "02",
+      "label": "February",
+      "events": [
+        {
+          "id": "2026-02-struggle-of-seeds-exhibition",
+          "title": "Exhibition and Panel「Struggle of Seeds」",
+          "location": "arebyte Digital Art Centre",
+          "category": "art",
+          "featured": true,
+          "video": {
+            "provider": "youtube",
+            "id": "gQBwDWmiIX0",
+            "embedUrl": "https://www.youtube-nocookie.com/embed/gQBwDWmiIX0?rel=0&modestbranding=1&playsinline=1&autoplay=1&mute=1",
+            "watchUrl": "https://www.youtube.com/watch?v=gQBwDWmiIX0",
+            "title": "Struggle of Seeds — video"
+          },
+          "media": [
+            "img-struggle-of-seeds-title",
+            "img-struggle-of-seeds-icrs-art-london",
+            "img-struggle-of-seeds-robot-2",
+            "img-struggle-of-seeds-robot-3",
+            "img-struggle-of-seeds-installation-3",
+            "img-struggle-of-seeds-installation-2",
+            "img-struggle-of-seeds-performance-wide",
+            "img-struggle-of-seeds-robot-performance",
+            "img-struggle-of-seeds-robot-and-audience",
+            "img-struggle-of-seeds-team"
+          ]
+        },
+        {
+          "id": "2026-02-chi-interview-ai-evolution",
+          "title": "CHI論文インタビュー「Artists on a Decade of AI Evolution」",
+          "category": "research",
+          "media": ["img-research-overview-art-robot-ai"]
+        },
+        {
+          "id": "2026-02-ual-photographers-interview",
+          "title": "Interview with photographers",
+          "location": "UAL, Stratford",
+          "category": "photo",
+          "media": ["img-london-arts-contact-sheet"]
+        },
+        {
+          "id": "2026-02-return-to-japan",
+          "title": "帰国",
+          "category": "community",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "2026-03",
+      "month": "03",
+      "label": "March",
+      "events": [
+        {
+          "id": "2026-03-mirise-shintomi",
+          "title": "劇団MIRISE 宮崎県新富町 訪問",
+          "location": "宮崎県新富町",
+          "category": "community",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "2026-04",
+      "month": "04",
+      "label": "April",
+      "events": [
+        {
+          "id": "2026-04-sco-report",
+          "title": "ロンドン芸術大学で学んだAIのための創作と映像表現の未来 報告会",
+          "location": "SCO",
+          "category": "education",
+          "media": []
+        },
+        {
+          "id": "2026-04-mt-fuji-ai-hackathon",
+          "title": "富士山麓AIハッカソン",
+          "location": "SANU 2nd Home 河口湖2nd",
+          "category": "community",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "2026-05",
+      "month": "05",
+      "label": "May",
+      "events": [
+        {
+          "id": "2026-05-kyoto-seika-lecture",
+          "title": "メディア表現 特別講義",
+          "location": "京都精華大学メディア表現学部",
+          "category": "education",
+          "media": ["img-lecture-audience"]
+        }
+      ]
+    },
+    {
+      "id": "2026-06",
+      "month": "06",
+      "label": "June",
+      "events": [
+        {
+          "id": "2026-06-cvpr-art-without-tattoo",
+          "title": "CVPR Art Gallery「Without Tattoo」",
+          "category": "art",
+          "featured": true,
+          "media": ["img-cvpr-art-without-tattoo-page", "img-cvpr-art-gallery-grid", "img-conference-hall"]
+        },
+        {
+          "id": "2026-06-icsr-robotic-selfie",
+          "title": "ICSR「Robotic Selfie: Robotic Photography and its social implications」発表",
+          "category": "research",
+          "featured": true,
+          "media": ["img-research-overview-art-robot-ai"]
+        }
+      ]
+    },
+    {
+      "id": "2026-07",
+      "month": "07",
+      "label": "July",
+      "events": [
+        {
+          "id": "2026-07-siggraph-struggle-of-seeds",
+          "title": "SIGGRAPH「Struggle of Seeds: Robotic Photography as a Performative Agent」発表",
+          "category": "research",
+          "featured": true,
+          "media": [
+            "img-struggle-of-seeds-title",
+            "img-struggle-of-seeds-icrs-art-london",
+            "img-struggle-of-seeds-robot-2",
+            "img-struggle-of-seeds-robot-3",
+            "img-struggle-of-seeds-installation-3",
+            "img-struggle-of-seeds-installation-2",
+            "img-struggle-of-seeds-performance-wide",
+            "img-struggle-of-seeds-robot-performance",
+            "img-struggle-of-seeds-robot-and-audience",
+            "img-struggle-of-seeds-team",
+            "img-research-overview-art-robot-ai"
+          ]
+        },
+        {
+          "id": "2026-07-creative-ai-meetup-hosted",
+          "title": "Creative AI Meetup 開催 with 川田十夢さん",
+          "category": "community",
+          "media": ["img-creative-ai-meetup-room"]
+        },
+        {
+          "id": "2026-07-fear-event",
+          "title": "「なぜ今、怖いに惹かれるのか」",
+          "location": "NOTHING NEW and CASTO",
+          "category": "community",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "2026-08",
+      "month": "08",
+      "label": "August",
+      "events": [
+        {
+          "id": "2026-08-tuip-lecture",
+          "title": "特別講義",
+          "location": "東京国際工科専門職大学",
+          "category": "education",
+          "media": ["img-lecture-audience"]
+        }
+      ]
+    },
+    {
+      "id": "2026-09",
+      "month": "09",
+      "label": "September",
+      "events": [
+        {
+          "id": "2026-09-pollinator",
+          "title": "社内 Pollinator 就任",
+          "category": "community",
+          "featured": true,
+          "media": ["img-pollinator-badge"]
+        }
+      ]
+    },
+    {
+      "id": "2026-10",
+      "month": "10",
+      "label": "October",
+      "events": [
+        {
+          "id": "2026-10-t3-photo-festival",
+          "title": "T3 Photo Festival Tokyo 2026 展示",
+          "location": "アクセンチュア芸術部",
+          "category": "photo",
+          "featured": true,
+          "media": ["img-t3-photo-festival-title", "img-accenture-art-salon-detail", "img-exhibition-visitor-view"]
+        }
+      ]
+    },
+    {
+      "id": "2026-11",
+      "month": "11",
+      "label": "November",
+      "events": [
+        {
+          "id": "2026-11-asian-digital-art-award",
+          "title": "アジアデジタルアート大賞展 FUKUOKA 入賞「Struggle of Seeds」",
+          "category": "art",
+          "featured": true,
+          "media": [
+            "img-struggle-of-seeds-title",
+            "img-struggle-of-seeds-icrs-art-london",
+            "img-struggle-of-seeds-robot-2",
+            "img-struggle-of-seeds-robot-3",
+            "img-struggle-of-seeds-installation-3",
+            "img-struggle-of-seeds-installation-2",
+            "img-struggle-of-seeds-performance-wide",
+            "img-struggle-of-seeds-robot-performance",
+            "img-struggle-of-seeds-robot-and-audience",
+            "img-struggle-of-seeds-team"
+          ]
+        },
+        {
+          "id": "2026-11-be-my-girl-live",
+          "title": "Be my Girl ONE MAN LIVE 2026『END READY』撮影",
+          "location": "LINE CUBE SHIBUYA",
+          "category": "photo",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "2026-12",
+      "month": "12",
+      "label": "December",
+      "events": [
+        {
+          "id": "2026-12-sec-idea-fes",
+          "title": "SEC IDEA FES 2026 開催",
+          "location": "実行委員長",
+          "category": "community",
+          "featured": true,
+          "media": ["img-event-schedule-detail", "img-sec-idea-fes-hall-a"]
+        },
+        {
+          "id": "2026-12-accv-pose-mutation",
+          "title": "ACCV「Pose Mutation: Target-Pose-Free Consistent Pose Exploration for Portrait Generation」発表",
+          "category": "research",
+          "featured": true,
+          "media": ["img-research-overview-art-robot-ai"]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="2026年の仕事、研究、展示、教育、写真を追体験する年次アーカイブ。" />
+    <title>2026 — A Year in Motion</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="site-progress" aria-hidden="true"><span></span></div>
+
+    <header class="site-header">
+      <a class="wordmark" href="#top" aria-label="2026のトップへ戻る">MM / 2026</a>
+      <nav class="header-nav" aria-label="ページ内ナビゲーション">
+        <a href="#timeline">Timeline</a>
+        <a href="#keynotes">Keynotes</a>
+        <a href="#archive">Archive</a>
+      </nav>
+      <button class="menu-button" type="button" aria-label="メニューを開く">＋</button>
+    </header>
+
+    <main id="top">
+      <section class="hero section-pad" aria-labelledby="hero-title">
+        <div class="hero-rail" aria-hidden="true">
+          <span>JAN — DEC</span>
+          <span class="hero-dot"></span>
+        </div>
+        <div class="hero-copy">
+          <p class="eyebrow">WORK / RESEARCH / IMAGE / COMMUNITY</p>
+          <h1 id="hero-title">2026</h1>
+          <p class="hero-subtitle">A year in motion.</p>
+          <p class="hero-intro">AIとイメージ、ロボットと身体、研究と場づくり。移動しながらつくり、出会いながら考えた一年の記録。</p>
+          <a class="scroll-cue" href="#timeline"><span>Scroll to explore</span><i>↓</i></a>
+        </div>
+        <figure class="hero-visual">
+          <img id="hero-image" src="outputs/site-assets/2026/struggle-of-seeds-title.png" alt="Struggle of Seedsのロボット作品" />
+          <figcaption><span>01 / 12</span><span>STRUGGLE OF SEEDS</span></figcaption>
+        </figure>
+      </section>
+
+      <section id="timeline" class="timeline-section section-pad" aria-labelledby="timeline-title">
+        <div class="section-heading">
+          <p class="eyebrow">A YEAR OF MAKING</p>
+          <h2 id="timeline-title">Timeline</h2>
+          <p>月を追いながら、イベントと作品のつながりをたどる。</p>
+        </div>
+        <div class="filters" role="toolbar" aria-label="カテゴリーフィルター">
+          <button class="filter-button is-active" type="button" data-filter="all">All</button>
+          <button class="filter-button" type="button" data-filter="art">Art</button>
+          <button class="filter-button" type="button" data-filter="research">Research</button>
+          <button class="filter-button" type="button" data-filter="education">Education</button>
+          <button class="filter-button" type="button" data-filter="community">Community</button>
+          <button class="filter-button" type="button" data-filter="photo">Photo</button>
+        </div>
+        <div class="timeline-layout">
+          <nav id="month-nav" class="month-nav" aria-label="月を選択"></nav>
+          <div id="timeline-list" class="timeline-list" aria-live="polite"></div>
+        </div>
+      </section>
+
+      <section id="keynotes" class="keynotes-section" aria-labelledby="keynotes-title">
+        <div class="section-pad keynotes-intro">
+          <p class="eyebrow">IN FOCUS</p>
+          <h2 id="keynotes-title">Three threads<br />that stayed in motion.</h2>
+          <p>重要な作品は、スクロール量に合わせて画像と問いが切り替わるケーススタディとして展開する。</p>
+        </div>
+        <div id="keynote-list"></div>
+      </section>
+
+      <section id="archive" class="archive-section section-pad" aria-labelledby="archive-title">
+        <div class="archive-header">
+          <div>
+            <p class="eyebrow">YEAR HIGHLIGHTS</p>
+            <h2 id="archive-title">Archive</h2>
+          </div>
+          <p id="archive-count">—</p>
+        </div>
+        <div id="archive-grid" class="archive-grid"></div>
+      </section>
+
+      <footer class="site-footer section-pad">
+        <p class="eyebrow">END / BEGIN AGAIN</p>
+        <h2>Keep moving.</h2>
+        <p>2026年に出会った問いを、次の制作と研究へ。</p>
+        <span class="footer-year">2026</span>
+      </footer>
+    </main>
+
+    <dialog id="gallery-dialog" class="gallery-dialog" aria-labelledby="gallery-title">
+      <div class="gallery-shell">
+        <button class="dialog-close" type="button" aria-label="ギャラリーを閉じる">×</button>
+        <div class="gallery-main">
+          <img id="gallery-image" src="" alt="" />
+          <div class="gallery-count" id="gallery-count"></div>
+        </div>
+        <div class="gallery-info">
+          <p class="eyebrow" id="gallery-kicker">EVENT</p>
+          <h2 id="gallery-title"></h2>
+          <p id="gallery-location"></p>
+          <div id="gallery-thumbs" class="gallery-thumbs"></div>
+        </div>
+      </div>
+    </dialog>
+
+    <noscript>このサイトのTimeline表示にはJavaScriptが必要です。</noscript>
+    <script src="app.js" defer></script>
+  </body>
+</html>
